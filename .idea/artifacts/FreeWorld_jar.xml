@@ -1,0 +1,94 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="FreeWorld.jar">
+    <output-path>$PROJECT_DIR$/run</output-path>
+    <root id="archive" name="FreeWorld.jar">
+      <element id="directory" name="META-INF">
+        <element id="file-copy" path="$PROJECT_DIR$/src/META-INF/MANIFEST.MF" />
+      </element>
+      <element id="module-output" name="FreeWorld.main" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-vulkan/3.4.3/ffdaf1898192059f059d66f9fa37e3debcac10e0/lwjgl-vulkan-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyfd/3.4.3/1cca6d63619d9fd0109e4fa3cc8bb5c37d88f2a6/lwjgl-tinyfd-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-fmod/3.4.3/49d12c6a5c8715e2f04cff4c2b6fa4bc9829dcec/lwjgl-fmod-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-nfd/3.4.3/82d179a2678cb2c1c3d5446c5298afed43a261b8/lwjgl-nfd-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengles/3.4.3/a7500785b594ed62feebfec6aa889c930752e279/lwjgl-opengles-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-ktx/3.4.3/1aeb2657e8162128f95b04f489f86aea856a454b/lwjgl-ktx-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-sdl/3.4.3/c02146735d6ff70d070c73532b435e5c893a346b/lwjgl-sdl-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-xxhash/3.4.3/b2be9876fed3cd2d7a65fb5619e316f953dcccd1/lwjgl-xxhash-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-mimalloc/3.4.3/964d790141874b8216e208a7cf93a6ca69bcae57/lwjgl-mimalloc-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-par/3.4.3/c0b688a29f08acc97fea59135b2f823df55b9257/lwjgl-par-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-shaderc/3.4.3/ba9fbc8fc4d50b3e4b436cc958ddb4abdb05867c/lwjgl-shaderc-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-lz4/3.4.3/bbd7410b81157154ef728fc775eac065c1785792/lwjgl-lz4-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-zstd/3.4.3/d4d61bc851f70f0826b86d94f96df85b2e8bfb1c/lwjgl-zstd-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-llvm/3.4.3/498faf1f281399403a9556859fe8d65bad3946fd/lwjgl-llvm-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-glfw/3.4.3/c01f7ecbbe1b7cfa8b867c18006c19301967dcec/lwjgl-glfw-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-nanovg/3.4.3/5b812a75f2591d588554678d7b14e60bb2433eaa/lwjgl-nanovg-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-assimp/3.4.3/fe8b466c0188fe7a0cb2ab6a6b00f92a6c09d522/lwjgl-assimp-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.4.3/c01f319d5eeebaa143feb143cc746687c88075a/lwjgl-freetype-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jemalloc/3.4.3/d329f1d23bdb18e504f2f5900a93d24b2454bd05/lwjgl-jemalloc-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openal/3.4.3/32b52cda5af6937a4e4bd321bdb83082025cb332/lwjgl-openal-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-hwloc/3.4.3/65412a84df0bcad472e567a1ee8906d954a9fee9/lwjgl-hwloc-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-msdfgen/3.4.3/d27a0c0442da5382700aaa234501619dd8661f06/lwjgl-msdfgen-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-stb/3.4.3/cdce54785bd3758e44a81f345d6260774d921c78/lwjgl-stb-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-nuklear/3.4.3/af2f42afcafa60c331310bd6486c355198eb32a2/lwjgl-nuklear-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-rpmalloc/3.4.3/bd7de316cde5cc4211eb3fcf5d85efc338353437/lwjgl-rpmalloc-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openxr/3.4.3/3cd1453371b813d4f0b9381c559a6bd4267fd28a/lwjgl-openxr-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openxr/3.4.3/11e5607b7574d0d55d56b97131f8003939867a35/lwjgl-openxr-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-bgfx/3.4.3/c948b3b58416c0f307ce9085fc2d96542c793fbb/lwjgl-bgfx-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-remotery/3.4.3/5d7f46ab412d455163f0c74420af4af6436e6d42/lwjgl-remotery-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-shaderc/3.4.3/44266572b8b8b5bbb05e71f13471337ac0d62aba/lwjgl-shaderc-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-spvc/3.4.3/996d1baf778567a6d8d6970a9eda5c4c18957386/lwjgl-spvc-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-lz4/3.4.3/f06891e2d7ff9ff2eef217e8d1dd0e42d6425ded/lwjgl-lz4-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-nanovg/3.4.3/564196e5446747b8d11803ca350071e845cc4951/lwjgl-nanovg-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openal/3.4.3/97c14cc0c264d64e4200fc319d86f559f8a6931/lwjgl-openal-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-meshoptimizer/3.4.3/730cd40a8c1514e4cc4d40b7dfa6f01e18d0d3b/lwjgl-meshoptimizer-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-meshoptimizer/3.4.3/c1352e2389c8cc19adb7cd1f2f334f7c59247768/lwjgl-meshoptimizer-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-yoga/3.4.3/570189be268a30cc8d4f932448e783fff5c82bf8/lwjgl-yoga-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-glfw/3.4.3/6ef4a0ab443924a1efb5dd6afdaa7bb25d36b44/lwjgl-glfw-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-msdfgen/3.4.3/a6e03069eda970b5b4fa4050eba083f88c8b0685/lwjgl-msdfgen-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-xxhash/3.4.3/97208dbaf4f63faed87def64d22c1f8ba9674463/lwjgl-xxhash-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-ktx/3.4.3/c90205bd8db66e27deeb6a2f676bde5a3bfe9b50/lwjgl-ktx-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyfd/3.4.3/6ca8a0675eb70bf5b0bc200e320bfdfb5a3d8139/lwjgl-tinyfd-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-lmdb/3.4.3/68bbd5f101cdcff8f5d032d3adb84310831ac3c8/lwjgl-lmdb-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.9/438e036486bad66b189bff385dd07dea4f74a146/joml-1.10.9.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.4.3/d2b12961d44f92860fb1ab501f9c69b7a2975236/lwjgl-freetype-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-lmdb/3.4.3/ed786d2cd56fe6eba0b6cb137350f77f99e5798/lwjgl-lmdb-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-stb/3.4.3/ada47b3ce6917bd113759f5caad20f2cca06d4c/lwjgl-stb-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengl/3.4.3/8f46f873190aa1d89f0f59818afcf125bd88adde/lwjgl-opengl-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opus/3.4.3/589f6a2f1b4791b109ec7ae8d934e5a7970726d/lwjgl-opus-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyexr/3.4.3/ff3e534cd5897f85c47acffbefbd41a6ab97d955/lwjgl-tinyexr-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-vma/3.4.3/816a6ac87f1e447e5346ca0e7a1078353f51fbd6/lwjgl-vma-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-harfbuzz/3.4.3/3a12e5c27787c697b3900d22a6090df9384617f1/lwjgl-harfbuzz-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-rpmalloc/3.4.3/befb1364a243b872f0dc0991a90aa022979921d9/lwjgl-rpmalloc-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-yoga/3.4.3/b08dd546f237df17a2cc3e37d0f8cb6065111e39/lwjgl-yoga-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-mimalloc/3.4.3/793e6a90df206adf5e14d1ea8cf78ddc16809c3c/lwjgl-mimalloc-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jemalloc/3.4.3/350f317eaf5295b1e53f6664ef5fdeeaaa7dcbf0/lwjgl-jemalloc-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengl/3.4.3/b81769ee48050f8c71e70839505f350bf9219d90/lwjgl-opengl-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opus/3.4.3/12990473b2d69b7ed006d2c26ffa72309cabc201/lwjgl-opus-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-assimp/3.4.3/5b5d35798d35da5c495fc5b9a5fa3419c10489bc/lwjgl-assimp-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opencl/3.4.3/2fc5d545a553a8146bd4bd1f660e8be46f8968cf/lwjgl-opencl-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengles/3.4.3/bea88885d9926448f8dc5189a254daf654f0c62d/lwjgl-opengles-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-hwloc/3.4.3/19a3d2088a1db98cea9547a8ca68c9bdd8f49db7/lwjgl-hwloc-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-odbc/3.4.3/1bdf9c59dea8eda7b496c1a722f32d9704d34396/lwjgl-odbc-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.4.3/7ab5265a73d8a959ed62332d546536ae6be2f0d5/lwjgl-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-llvm/3.4.3/d8e33fb675d1b114b96b156e37a9ec6758126627/lwjgl-llvm-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-nuklear/3.4.3/d985edd45c1190f783beb6894263de909bc8224e/lwjgl-nuklear-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-spng/3.4.3/ac816c4521d282440f9867be23ae2e076bae7c15/lwjgl-spng-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-bgfx/3.4.3/dda080cc9d6eb6655efaf552c78a09ac6e157b6f/lwjgl-bgfx-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-harfbuzz/3.4.3/6400ec0cb9870c4f0eb58d6c870eb73a5e192632/lwjgl-harfbuzz-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-renderdoc/3.4.3/f6f5161af90464bb5f6c2618f7bc0b8173d3b34/lwjgl-renderdoc-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-remotery/3.4.3/f549f6f13b142c16648eb422abec5792e38c8c1b/lwjgl-remotery-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-nfd/3.4.3/4614a07220f24f05dc2411a6bac349f24a4747b4/lwjgl-nfd-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-par/3.4.3/dcb2ff486b8e7e209804c4a1449aa984d4cac38d/lwjgl-par-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-egl/3.4.3/f268ad4acc574f5a63fd4676d3d197a11cba2aa0/lwjgl-egl-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-sdl/3.4.3/b91110fdb7a3c09feaac07ee06e0757a8ac33d03/lwjgl-sdl-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyexr/3.4.3/14bea3b60f9753fa93ecc9b8ef6d497ceefc05a1/lwjgl-tinyexr-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-spng/3.4.3/3a134111ce70d69463278a2a9ab5a20c84cd6484/lwjgl-spng-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jawt/3.4.3/867d4de48b4ee9d876e74a7b56ecb2126354a7d5/lwjgl-jawt-3.4.3.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-zstd/3.4.3/ad35b82726525b649531aea44b9945c3432cfa1e/lwjgl-zstd-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.4.3/27e3d2f08b2bcf4fb56a58b836d9437419b980d7/lwjgl-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-vma/3.4.3/ccdda5496cb9c1d77e7a7c94a3284ca44b5e3176/lwjgl-vma-3.4.3-natives-windows.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-spvc/3.4.3/98e5b5ef5159100b26a169a9aed6c24e820e3eaa/lwjgl-spvc-3.4.3.jar" path-in-jar="/" />
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/resources" />
+    </root>
+  </artifact>
+</component>
